@@ -1,0 +1,22 @@
+services:
+  # Build definition
+  build:
+    dockerfilePath: ./Dockerfile
+
+  # Environment variables
+  env:
+    - key: NODE_ENV
+      value: production
+    - key: PORT
+      value: 10000
+    - key: HOST
+      value: 0.0.0.0
+
+  # Health check
+  healthCheckPath: /health
+
+  # Auto-deploy on push to main branch
+  autoDeploy: true
+
+  # Plan: free (or starter)
+  plan: free
